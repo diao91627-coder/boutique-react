@@ -134,3 +134,37 @@ button:disabled {
 }
 
 panier li button { margin-left: 6px; }
+
+.entete {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.entete h1 { margin: 0; }
+
+.page {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.panier {
+  padding: 20px;
+  align-self: start;
+}
+
+.panier li button { margin-left: 6px; }
+
+@media (max-width: 700px) {
+  .page { grid-template-columns: 1fr; }
+  .grille { grid-template-columns: 1fr; }
+}
