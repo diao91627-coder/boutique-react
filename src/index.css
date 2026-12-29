@@ -111,12 +111,12 @@ body {
 }
 
 .prix {
-  color: #d9691f;
+  color:#1b8a6b;
   font-weight: bold;
 }
 
 button {
-  background: #e8772e;
+  background: #1b8a6b;
   color: white;
   border: none;
   border-radius: 8px;
@@ -125,7 +125,7 @@ button {
 }
 
 button:hover {
-  background: #c65f1b;
+  background: #1b8a6b;
 }
 
 button:disabled {
