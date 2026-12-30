@@ -1,32 +1,19 @@
-# React + TypeScript + Vite
+# Mini-boutique React
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Une boutique avec catalogue, recherche, filtre et panier, en React et TypeScript.
 
-Currently, two official plugins are available:
+## Lancer le projet
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+    npm install
+    npm run dev
 
-## React Compiler
+## Comparaison des deux ateliers
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Appels à afficherPanier() et afficherCatalogue() :
+   atelier 1: 7 fois ; atelier 2 : 0, React réaffiche quand l'état change.
 
-## Expanding the Oxlint configuration
+2. Fichiers identiques : types.ts, catalogue.ts, outils.ts, panier.ts,
+   car ils contiennent des données et des calculs, sans affichage.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+3. Un avantage :React met l'affichage a jour tout seul quand l'etat change,et le code est decoupe en composants facile a retrouver.
+   Une difficulté : transmetre la fonction onAjouter de composant en composant, et respecter les majuscule dans les noms de fichiers.
